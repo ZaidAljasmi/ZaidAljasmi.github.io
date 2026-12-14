@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 340" width="820" height="340">
+  <rect width="820" height="340" rx="6" fill="#292522" />
+
+  
+  <g font-family="monospace" font-size="12">
+    <g fill="#867462" text-anchor="end">
+      <text x="26" y="26">1</text>
+      <text x="26" y="45">2</text>
+      <text x="26" y="64">3</text>
+      <text x="26" y="83">4</text>
+      <text x="26" y="102">5</text>
+      <text x="26" y="121">6</text>
+      <text x="26" y="140">7</text>
+      <text x="26" y="159">8</text>
+      <text x="26" y="178">9</text>
+      <text x="26" y="197">10</text>
+      <text x="26" y="216">11</text>
+      <text x="26" y="235">12</text>
+      <text x="26" y="254">13</text>
+    </g>
+    <g fill="#867462">
+      <text x="12" y="273">~</text>
+      <text x="12" y="292">~</text>
+    </g>
+
+    
+    <text x="38" y="26"><tspan fill="#85B695">#include</tspan> <tspan fill="#A3A9CE" font-style="italic">&lt;stdio.h&gt;</tspan></text>
+    <text x="38" y="64"><tspan fill="#7B9695">int</tspan> <tspan fill="#EBC06D">main</tspan><tspan fill="#8B7449">() {</tspan></text>
+    <text x="38" y="83">  <tspan fill="#7B9695">int</tspan> <tspan fill="#ECE1D7">matrix</tspan><tspan fill="#8B7449">[</tspan><tspan fill="#CF9BC2">2</tspan><tspan fill="#8B7449">][</tspan><tspan fill="#CF9BC2">3</tspan><tspan fill="#8B7449">]</tspan> <tspan fill="#D47766">=</tspan> <tspan fill="#8B7449">{</tspan></text>
+    <text x="38" y="102">    <tspan fill="#8B7449">{</tspan><tspan fill="#CF9BC2">7</tspan><tspan fill="#BD8183">,</tspan> <tspan fill="#CF9BC2">0</tspan><tspan fill="#BD8183">,</tspan> <tspan fill="#CF9BC2">2</tspan><tspan fill="#8B7449">}</tspan><tspan fill="#BD8183">,</tspan></text>
+    <text x="38" y="121">    <tspan fill="#8B7449">{</tspan><tspan fill="#CF9BC2">5</tspan><tspan fill="#BD8183">,</tspan> <tspan fill="#CF9BC2">1</tspan><tspan fill="#BD8183">,</tspan> <tspan fill="#CF9BC2">3</tspan><tspan fill="#8B7449">}</tspan></text>
+    <text x="38" y="140">  <tspan fill="#8B7449">}</tspan><tspan fill="#BD8183">;</tspan></text>
+    <text x="38" y="178">  <tspan fill="#EBC06D">scanf</tspan><tspan fill="#8B7449">(</tspan><tspan fill="#A3A9CE" font-style="italic">"%d"</tspan><tspan fill="#BD8183">,</tspan> <tspan fill="#D47766">&amp;</tspan><tspan fill="#ECE1D7">matrix</tspan><tspan fill="#8B7449">[</tspan><tspan fill="#CF9BC2">0</tspan><tspan fill="#8B7449">][</tspan><tspan fill="#CF9BC2">1</tspan><tspan fill="#8B7449">])</tspan><tspan fill="#BD8183">;</tspan></text>
+    <text x="38" y="197">  <tspan fill="#EBC06D">printf</tspan><tspan fill="#8B7449">(</tspan><tspan fill="#A3A9CE" font-style="italic">"%d\n"</tspan><tspan fill="#BD8183">,</tspan> <tspan fill="#ECE1D7">matrix</tspan><tspan fill="#8B7449">[</tspan><tspan fill="#CF9BC2">0</tspan><tspan fill="#8B7449">][</tspan><tspan fill="#CF9BC2">1</tspan><tspan fill="#8B7449">])</tspan><tspan fill="#BD8183">;</tspan></text>
+    <text x="38" y="235">  <tspan fill="#E49B5D">return</tspan> <tspan fill="#CF9BC2">0</tspan><tspan fill="#BD8183">;</tspan></text>
+    <text x="38" y="254" fill="#8B7449">}</text>
+
+    
+    <rect x="0" y="302" width="409" height="22" fill="#34302C" />
+    <text x="10" y="317" fill="#ECE1D7">test.c (full)</text>
+    <text x="399" y="317" fill="#ECE1D7" text-anchor="end">[c]  All</text>
+  </g>
+
+  
+  <line x1="410" y1="0" x2="410" y2="340" stroke="#867462" stroke-width="1" />
+
+  
+  <g font-family="monospace" font-size="12">
+    <g fill="#867462" text-anchor="end">
+      <text x="436" y="26">1</text>
+      <text x="436" y="45">2</text>
+      <text x="436" y="64">3</text>
+      <text x="436" y="83">4</text>
+      <text x="436" y="102">5</text>
+      <text x="436" y="121">6</text>
+      <text x="436" y="140">7</text>
+      <text x="436" y="159">8</text>
+      <text x="436" y="178">9</text>
+      <text x="436" y="197">10</text>
+      <text x="436" y="216">11</text>
+      <text x="436" y="235">12</text>
+      <text x="436" y="254">13</text>
+    </g>
+    <g fill="#867462">
+      <text x="422" y="273">~</text>
+      <text x="422" y="292">~</text>
+    </g>
+
+    
+    <g fill="#ECE1D7">
+      <text x="448" y="26"><tspan fill="#85B695">#include</tspan> <tspan fill="#A3A9CE" font-style="italic">&lt;stdio.h&gt;</tspan></text>
+      <text x="448" y="64"><tspan fill="#7B9695">int</tspan> main() {</text>
+      <text x="448" y="83">  <tspan fill="#7B9695">int</tspan> matrix[<tspan fill="#CF9BC2">2</tspan>][<tspan fill="#CF9BC2">3</tspan>] = {</text>
+      <text x="448" y="102">    {<tspan fill="#CF9BC2">7</tspan>, <tspan fill="#CF9BC2">0</tspan>, <tspan fill="#CF9BC2">2</tspan>},</text>
+      <text x="448" y="121">    {<tspan fill="#CF9BC2">5</tspan>, <tspan fill="#CF9BC2">1</tspan>, <tspan fill="#CF9BC2">3</tspan>}</text>
+      <text x="448" y="140">  };</text>
+      <text x="448" y="178">  scanf(<tspan fill="#A3A9CE" font-style="italic">"%d"</tspan>, &amp;matrix[<tspan fill="#CF9BC2">0</tspan>][<tspan fill="#CF9BC2">1</tspan>]);</text>
+      <text x="448" y="197">  printf(<tspan fill="#A3A9CE" font-style="italic">"%d\n"</tspan>, matrix[<tspan fill="#CF9BC2">0</tspan>][<tspan fill="#CF9BC2">1</tspan>]);</text>
+      <text x="448" y="235">  <tspan fill="#E49B5D">return</tspan> <tspan fill="#CF9BC2">0</tspan>;</text>
+      <text x="448" y="254">}</text>
+    </g>
+
+    
+    <rect x="411" y="302" width="409" height="22" fill="#34302C" />
+    <text x="421" y="317" fill="#ECE1D7">test.c (minimal)</text>
+    <text x="810" y="317" fill="#ECE1D7" text-anchor="end">[c]  All</text>
+  </g>
+</svg>
