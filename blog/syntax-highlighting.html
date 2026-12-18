@@ -8,37 +8,36 @@
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
-  <div class="wrap">
-    <header class="top">
-      <ul class="nav">
-        <li><a href="../index.html">home</a></li>
-        <li><a href="../blog.html" aria-current="page">blog</a></li>
-        <li><a href="../links.html">links</a></li>
-        <li><a href="../photos.html">photos</a></li>
-        <li><a href="../software.html">software</a></li>
-        <li><a href="../about.html">about me</a></li>
-      </ul>
-    </header>
-    <main class="card">
-      <h2>everyone is getting syntax highlighting wrong</h2>
-      <p class="muted"><time>2026-12-14</time></p>
+  <nav class="side">
+    <a class="site" href="../index.html">Zaid Aljasmi</a>
+    <ul>
+      <li><a href="../words.html">words</a></li>
+      <li><a href="../blog.html" aria-current="page">blog</a></li>
+      <li><a href="../links.html">links</a></li>
+      <li><a href="../photos.html">photos</a></li>
+      <li><a href="../software.html">good software</a></li>
+    </ul>
+  </nav>
+  <main class="page">
+    <h1>everyone is getting syntax highlighting wrong</h1>
+    <p class="muted"><time>2026-12-14</time></p>
 
-      <p>Syntax highlighting is meant to help you read and navigate code faster, yet most color themes do the exact opposite. When variables, keywords, operators, and function calls all get bright, distinct colors, nothing stands out. If everything is highlighted, nothing is highlighted.</p>
+    <p>Syntax highlighting is meant to help you read and navigate code faster, yet most color themes do the exact opposite. When variables, keywords, operators, and function calls all get bright, distinct colors, nothing stands out. If everything is highlighted, nothing is highlighted.</p>
 
-      <p>A functional color scheme should rely on a small enough set of colors that you can hold all of them in your head at once. Instead of coloring common elements that make up 75% of a C file—like variable references, keywords, and punctuation—I prefer keeping them in the base text color (or slightly dimmed for brackets) and reserving color strictly for rare, high-signal landmarks:</p>
+    <p>A functional color scheme should rely on a small enough set of colors that you can hold all of them in your head at once. Instead of coloring common elements that make up 75% of a C file—like variable references, keywords, and punctuation—I prefer keeping them in the base text color (or slightly dimmed for brackets) and reserving color strictly for rare, high-signal landmarks:</p>
 
-      <ul class="list">
-        <li><strong>Constants and strings</strong> – logic entry points and literal data.</li>
-        <li><strong>Top-level definitions</strong> – function signatures and structural boundaries.</li>
-        <li><strong>Explanatory comments</strong> – bright and visible rather than hidden in grey, because good comments explain intent that code alone cannot express.</li>
-      </ul>
+    <ul class="list">
+      <li><strong>Constants and strings</strong> – logic entry points and literal data.</li>
+      <li><strong>Top-level definitions</strong> – function signatures and structural boundaries.</li>
+      <li><strong>Explanatory comments</strong> – bright and visible rather than hidden in grey, because good comments explain intent that code alone cannot express.</li>
+    </ul>
 
-      <p>In my own setup, I use the <strong>Melange</strong> color scheme tuned with this restrained approach. Its warm, low-glare palette keeps the code calm while making definitions, literals, and comments immediately scannable:</p>
+    <p>In my own setup, I use the <strong>Melange</strong> color scheme tuned with this restrained approach. Its warm, low-glare palette keeps the code calm while making definitions, literals, and comments immediately scannable:</p>
 
-      <p><img src="../assets/melange-highlight.svg" alt="Comparison between noisy syntax highlighting and minimal Melange highlighting in C" style="max-width:100%;height:auto;"></p>
+    <p><img src="../assets/melange-highlight.svg" alt="Comparison between noisy syntax highlighting and minimal Melange highlighting in C" style="max-width:100%;height:auto;"></p>
 
-      <p class="muted">Inspired by Nikita Prokopov’s essay on minimalist syntax highlighting.</p>
-    </main>
-  </div>
+    <p class="muted">Inspired by Nikita Prokopov’s essay on minimalist syntax highlighting.</p>
+    <div class="mfoot">2026-12-14</div>
+  </main>
 </body>
 </html>

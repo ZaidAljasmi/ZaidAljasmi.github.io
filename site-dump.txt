@@ -1,0 +1,446 @@
+=================== FILE: about.html ===================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>About me — Zaid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <ul class="nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="blog.html">blog</a></li>
+        <li><a href="links.html">links</a></li>
+        <li><a href="photos.html">photos</a></li>
+        <li><a href="software.html">software</a></li>
+        <li><a href="about.html" aria-current="page">about me</a></li>
+      </ul>
+    </header>
+    <main class="card">
+      <h2>about me</h2>
+      <p>I am <strong>Zaid Aljasmi</strong>, an undergraduate student of Computer Engineering and a C programmer. My work and interests focus on systems programming and developing free and open-source software.</p>
+    </main>
+  </div>
+</body>
+</html>
+=================== FILE: blog.html ===================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Blog — Zaid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <ul class="nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="blog.html" aria-current="page">blog</a></li>
+        <li><a href="links.html">links</a></li>
+        <li><a href="photos.html">photos</a></li>
+        <li><a href="software.html">software</a></li>
+        <li><a href="about.html">about me</a></li>
+      </ul>
+    </header>
+    <main class="card">
+      <h2>blog</h2>
+      <ul class="list">
+        <li><time>2026-12-14</time> – <a href="blog/syntax-highlighting.html">everyone is getting syntax highlighting wrong</a></li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>
+=================== FILE: index.html ===================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Zaid Aljasmi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <div class="wrap">
+    <main class="card hero">
+      <img class="avatar" src="assets/me.jpg" alt="Zaid Aljasmi" width="168" height="168">
+      <h1 class="name">Zaid Aljasmi</h1>
+      <ul class="nav">
+        <li><a href="blog.html">blog</a></li>
+        <li><a href="links.html">links</a></li>
+        <li><a href="photos.html">photos</a></li>
+        <li><a href="software.html">software</a></li>
+        <li><a href="about.html">about me</a></li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>
+=================== FILE: links.html ===================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Links — Zaid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <ul class="nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="blog.html">blog</a></li>
+        <li><a href="links.html" aria-current="page">links</a></li>
+        <li><a href="photos.html">photos</a></li>
+        <li><a href="software.html">software</a></li>
+        <li><a href="about.html">about me</a></li>
+      </ul>
+    </header>
+    <main class="card">
+      <h2>links</h2>
+      <ul class="list">
+        <li><a href="https://github.com/ZaidAljasmi">github</a> <span class="muted">– code</span></li>
+        <li><a href="mailto:ZaidAljasmi@proton.me">email</a> <span class="muted">– write to me</span></li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>
+=================== FILE: photos.html ===================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Photos — Zaid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <ul class="nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="blog.html">blog</a></li>
+        <li><a href="links.html">links</a></li>
+        <li><a href="photos.html" aria-current="page">photos</a></li>
+        <li><a href="software.html">software</a></li>
+        <li><a href="about.html">about me</a></li>
+      </ul>
+    </header>
+    <main class="card">
+      <h2>photos</h2>
+      <div class="grid">
+        <figure>photo 1</figure>
+        <figure>photo 2</figure>
+        <figure>photo 3</figure>
+        <figure>photo 4</figure>
+        <figure>photo 5</figure>
+        <figure>photo 6</figure>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
+=================== FILE: software.html ===================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>Software — Zaid</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <ul class="nav">
+        <li><a href="index.html">home</a></li>
+        <li><a href="blog.html">blog</a></li>
+        <li><a href="links.html">links</a></li>
+        <li><a href="photos.html">photos</a></li>
+        <li><a href="software.html" aria-current="page">software</a></li>
+        <li><a href="about.html">about me</a></li>
+      </ul>
+    </header>
+    <main class="card">
+      <h2>software</h2>
+      <ul class="list">
+        <li><a href="https://github.com/ZaidAljasmi/Signal_Analysis_Lab">Signal Analysis Lab</a> <span class="muted">– Periodic and Aperiodic Signal Analyzer</span></li>
+      </ul>
+    </main>
+  </div>
+</body>
+</html>
+=================== FILE: blog/syntax-highlighting.html ===================
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <title>everyone is getting syntax highlighting wrong — Zaid</title>
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <ul class="nav">
+        <li><a href="../index.html">home</a></li>
+        <li><a href="../blog.html" aria-current="page">blog</a></li>
+        <li><a href="../links.html">links</a></li>
+        <li><a href="../photos.html">photos</a></li>
+        <li><a href="../software.html">software</a></li>
+        <li><a href="../about.html">about me</a></li>
+      </ul>
+    </header>
+    <main class="card">
+      <h2>everyone is getting syntax highlighting wrong</h2>
+      <p class="muted"><time>2026-12-14</time></p>
+
+      <p>Syntax highlighting is meant to help you read and navigate code faster, yet most color themes do the exact opposite. When variables, keywords, operators, and function calls all get bright, distinct colors, nothing stands out. If everything is highlighted, nothing is highlighted.</p>
+
+      <p>A functional color scheme should rely on a small enough set of colors that you can hold all of them in your head at once. Instead of coloring common elements that make up 75% of a C file—like variable references, keywords, and punctuation—I prefer keeping them in the base text color (or slightly dimmed for brackets) and reserving color strictly for rare, high-signal landmarks:</p>
+
+      <ul class="list">
+        <li><strong>Constants and strings</strong> – logic entry points and literal data.</li>
+        <li><strong>Top-level definitions</strong> – function signatures and structural boundaries.</li>
+        <li><strong>Explanatory comments</strong> – bright and visible rather than hidden in grey, because good comments explain intent that code alone cannot express.</li>
+      </ul>
+
+      <p>In my own setup, I use the <strong>Melange</strong> color scheme tuned with this restrained approach. Its warm, low-glare palette keeps the code calm while making definitions, literals, and comments immediately scannable:</p>
+
+      <p><img src="../assets/melange-highlight.svg" alt="Comparison between noisy syntax highlighting and minimal Melange highlighting in C" style="max-width:100%;height:auto;"></p>
+
+      <p class="muted">Inspired by Nikita Prokopov’s essay on minimalist syntax highlighting.</p>
+    </main>
+  </div>
+</body>
+</html>
+=================== FILE: style.css ===================
+/* ============================================================================
+   Personal site — melange colors (dark + light), solid background, no images.
+   Palette = melange-nvim's own (a = grays, b = bright, c = normal, d = tints).
+
+   Theme choice (edit here or in the <html> tag of each page):
+     default                      -> follows the visitor's system (dark / light)
+     <html data-theme="dark">     -> always dark
+     <html data-theme="light">    -> always light
+
+   No bold anywhere. Italic is used only for the name on the home page.
+   ============================================================================ */
+
+:root {
+  /* melange dark */
+  --bg:     #292522;   /* a.bg    */
+  --float:  #34302C;   /* a.float */
+  --sel:    #403A36;   /* a.sel   */
+  --ui:     #867462;   /* a.ui    */
+  --com:    #C1A78E;   /* a.com   */
+  --fg:     #ECE1D7;   /* a.fg    */
+  --accent: #EBC06D;   /* b.yellow */
+  color-scheme: dark;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    /* melange light */
+    --bg:     #F1F1F1;
+    --float:  #E9E1DB;
+    --sel:    #D9D3CE;
+    --ui:     #A98A78;
+    --com:    #7D6658;
+    --fg:     #54433A;
+    --accent: #A06D00;
+    color-scheme: light;
+  }
+}
+
+:root[data-theme="light"] {
+  --bg:     #F1F1F1;
+  --float:  #E9E1DB;
+  --sel:    #D9D3CE;
+  --ui:     #A98A78;
+  --com:    #7D6658;
+  --fg:     #54433A;
+  --accent: #A06D00;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { background: var(--bg); }
+
+body {
+  background: var(--bg);              /* solid melange background, no image */
+  color: var(--fg);
+  font-family: "Iosevka Term", "Iosevka", ui-monospace, "JetBrains Mono",
+               "DejaVu Sans Mono", monospace;
+  font-size: 18px;
+  font-weight: normal;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+h1, h2, h3, strong, b, th { font-weight: normal; }
+
+::selection { background: var(--sel); color: var(--fg); }
+
+a { color: var(--accent); text-decoration: none; }
+a:hover { color: var(--fg); text-decoration: underline; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+/* ---- layout ------------------------------------------------------------- */
+
+.wrap {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.card {
+  background: var(--float);
+  border: 2px solid var(--ui);
+  padding: 24px;
+}
+
+/* ---- navigation buttons ------------------------------------------------- */
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  list-style: none;
+}
+
+.nav a {
+  display: block;
+  padding: 6px 14px;
+  background: var(--bg);
+  border: 1px solid var(--ui);
+  color: var(--com);
+}
+
+.nav a::before { content: "\203A\00a0"; color: var(--ui); }   /* › */
+
+.nav a:hover {
+  background: var(--sel);
+  color: var(--fg);
+  text-decoration: none;
+}
+
+.nav a[aria-current="page"] {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.nav a[aria-current="page"]::before { color: var(--accent); }
+
+/* ---- home --------------------------------------------------------------- */
+
+.home .wrap {
+  width: min(860px, 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 40px 24px 36px;
+  text-align: center;
+}
+
+.avatar {
+  width: 168px;
+  height: 168px;
+  border-radius: 50%;
+  border: 2px solid var(--ui);
+  background: var(--bg);
+  object-fit: cover;
+  display: block;
+}
+
+.name {
+  font-size: 2rem;
+  font-style: italic;                 /* the only italic on the site */
+  font-weight: normal;
+  color: var(--fg);
+  line-height: 1.2;
+}
+
+/* ---- inner pages -------------------------------------------------------- */
+
+.top { margin-bottom: 20px; }
+
+.card h2 {
+  font-size: 1.25rem;
+  color: var(--accent);
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--ui);
+}
+
+.card p + p { margin-top: 12px; }
+
+.list { list-style: none; }
+.list li { padding: 4px 0; }
+.list li::before { content: "\2022\00a0\00a0"; color: var(--ui); }
+
+.list time,
+.list .tag {
+  color: var(--com);
+  background: var(--bg);
+  padding: 0 6px;
+  margin-right: 6px;
+}
+
+.muted { color: var(--com); }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.grid figure {
+  background: var(--bg);
+  border: 1px solid var(--ui);
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ui);
+  overflow: hidden;
+}
+.grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+footer {
+  margin-top: 20px;
+  text-align: center;
+  color: var(--ui);
+  font-size: 0.85rem;
+}
+
+@media (max-width: 480px) {
+  body { font-size: 16px; }
+  .name { font-size: 1.6rem; }
+  .avatar { width: 140px; height: 140px; }
+  .card { padding: 18px; }
+}

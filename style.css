@@ -1,24 +1,24 @@
 /* ============================================================================
-   Personal site — melange colors (dark + light), solid background, no images.
-   Palette = melange-nvim's own (a = grays, b = bright, c = normal, d = tints).
+   Personal site — man-page layout, melange colors (dark + light).
+   Palette = melange-nvim's own.
 
    Theme choice (edit here or in the <html> tag of each page):
      default                      -> follows the visitor's system (dark / light)
      <html data-theme="dark">     -> always dark
      <html data-theme="light">    -> always light
 
-   No bold anywhere. Italic is used only for the name on the home page.
+   No bold anywhere.
    ============================================================================ */
 
 :root {
   /* melange dark */
-  --bg:     #292522;   /* a.bg    */
-  --float:  #34302C;   /* a.float */
-  --sel:    #403A36;   /* a.sel   */
-  --ui:     #867462;   /* a.ui    */
-  --com:    #C1A78E;   /* a.com   */
-  --fg:     #ECE1D7;   /* a.fg    */
-  --accent: #EBC06D;   /* b.yellow */
+  --bg:     #292522;
+  --float:  #34302C;
+  --sel:    #403A36;
+  --ui:     #867462;
+  --com:    #C1A78E;
+  --fg:     #ECE1D7;
+  --accent: #EBC06D;
   color-scheme: dark;
 }
 
@@ -47,169 +47,110 @@
   color-scheme: light;
 }
 
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* { box-sizing: border-box; }
 
 html { background: var(--bg); }
 
 body {
-  background: var(--bg);              /* solid melange background, no image */
-  color: var(--fg);
-  font-family: "Iosevka Term", "Iosevka", ui-monospace, "JetBrains Mono",
-               "DejaVu Sans Mono", monospace;
-  font-size: 18px;
-  font-weight: normal;
-  line-height: 1.6;
+  margin: 0;
+  padding: 36px;
+  display: flex;
+  gap: 130px;
+  align-items: flex-start;
   min-height: 100vh;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: "Times New Roman", Times, "Liberation Serif", serif;
+  font-size: 20px;
+  font-weight: normal;
+  line-height: 1.3;
 }
 
-h1, h2, h3, strong, b, th { font-weight: normal; }
+h1, strong, b { font-weight: normal; }
 
 ::selection { background: var(--sel); color: var(--fg); }
 
-a { color: var(--accent); text-decoration: none; }
-a:hover { color: var(--fg); text-decoration: underline; }
+a { color: var(--accent); text-decoration: underline; }
+a:hover { color: var(--fg); }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 
-/* ---- layout ------------------------------------------------------------- */
+/* ---- sidebar ------------------------------------------------------------ */
 
-.wrap {
-  width: min(760px, 100%);
-  margin: 0 auto;
-  padding: 24px 16px 48px;
-}
+.side { flex: 0 0 213px; width: 213px; }
 
-.card {
-  background: var(--float);
-  border: 2px solid var(--ui);
-  padding: 24px;
-}
-
-/* ---- navigation buttons ------------------------------------------------- */
-
-.nav {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  list-style: none;
-}
-
-.nav a {
+.side .site {
   display: block;
-  padding: 6px 14px;
-  background: var(--bg);
-  border: 1px solid var(--ui);
-  color: var(--com);
-}
-
-.nav a::before { content: "\203A\00a0"; color: var(--ui); }   /* › */
-
-.nav a:hover {
-  background: var(--sel);
+  font-size: 1.3rem;
   color: var(--fg);
-  text-decoration: none;
-}
-
-.nav a[aria-current="page"] {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-.nav a[aria-current="page"]::before { color: var(--accent); }
-
-/* ---- home --------------------------------------------------------------- */
-
-.home .wrap {
-  width: min(860px, 100%);
-  min-height: 100vh;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-}
-
-.hero {
-  width: 100%;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 18px;
-  padding: 40px 24px 36px;
-  text-align: center;
-}
-
-.avatar {
-  width: 168px;
-  height: 168px;
-  border-radius: 50%;
-  border: 2px solid var(--ui);
-  background: var(--bg);
-  object-fit: cover;
-  display: block;
-}
-
-.name {
-  font-size: 2rem;
-  font-style: italic;                 /* the only italic on the site */
-  font-weight: normal;
-  color: var(--fg);
-  line-height: 1.2;
-}
-
-/* ---- inner pages -------------------------------------------------------- */
-
-.top { margin-bottom: 20px; }
-
-.card h2 {
-  font-size: 1.25rem;
-  color: var(--accent);
-  margin-bottom: 14px;
   padding-bottom: 8px;
-  border-bottom: 1px solid var(--ui);
+  margin-bottom: 14px;
+  border-bottom: 1px dotted var(--ui);
+}
+.side .site:hover { color: var(--accent); }
+
+.side ul { list-style: none; margin: 0; padding: 0; }
+.side li { margin: 0 0 10px; }
+.side li a { color: var(--com); text-decoration: none; }
+.side li a::before { content: "\203A\00a0"; color: var(--ui); }
+.side li a:hover { color: var(--fg); text-decoration: underline; }
+.side li a[aria-current="page"] { color: var(--accent); }
+.side li a[aria-current="page"]::before { color: var(--accent); }
+
+/* ---- page --------------------------------------------------------------- */
+
+.page { flex: 1 1 auto; max-width: 988px; min-width: 0; }
+
+h1 {
+  display: inline-block;
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+  color: var(--accent);
+  border-bottom: 1px dotted var(--ui);
 }
 
-.card p + p { margin-top: 12px; }
-
-.list { list-style: none; }
-.list li { padding: 4px 0; }
-.list li::before { content: "\2022\00a0\00a0"; color: var(--ui); }
-
-.list time,
-.list .tag {
-  color: var(--com);
-  background: var(--bg);
-  padding: 0 6px;
-  margin-right: 6px;
-}
+p { margin: 0 0 14px; }
 
 .muted { color: var(--com); }
+
+.list { list-style: none; margin: 0 0 14px; padding: 0; }
+.list li { margin: 0 0 8px; }
+.list li::before { content: "\2022\00a0\00a0"; color: var(--ui); }
+.list time { color: var(--com); }
 
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
   gap: 12px;
+  margin-bottom: 14px;
 }
-
 .grid figure {
-  background: var(--bg);
-  border: 1px solid var(--ui);
+  margin: 0;
   aspect-ratio: 4 / 3;
+  border: 1px solid var(--ui);
   display: flex;
   align-items: center;
   justify-content: center;
   color: var(--ui);
-  overflow: hidden;
 }
-.grid img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-footer {
-  margin-top: 20px;
+img { max-width: 100%; height: auto; }
+
+.mfoot {
+  margin-top: 18px;
+  padding-top: 2px;
+  border-top: 1px dotted var(--ui);
   text-align: center;
-  color: var(--ui);
-  font-size: 0.85rem;
+  font-size: 0.95rem;
+  color: var(--com);
 }
 
-@media (max-width: 480px) {
-  body { font-size: 16px; }
-  .name { font-size: 1.6rem; }
-  .avatar { width: 140px; height: 140px; }
-  .card { padding: 18px; }
+/* ---- small screens ------------------------------------------------------ */
+
+@media (max-width: 800px) {
+  body { flex-direction: column; gap: 24px; padding: 20px; font-size: 18px; }
+  .side { width: 100%; flex: none; }
+  .side ul { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+  .side li { margin: 0; }
 }
+
+.note { color: var(--com); }
